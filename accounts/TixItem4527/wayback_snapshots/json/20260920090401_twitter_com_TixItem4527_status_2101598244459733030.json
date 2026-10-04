@@ -1,0 +1,336 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2101598008823685120",
+        "13_2101598063169323008",
+        "3_2101598232308842496"
+      ]
+    },
+    "author_id": "1708446662514110464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2101598244459733030",
+    "created_at": "2026-09-20T09:04:01.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-20T10:04:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2101598244459733030"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 5,
+          "start": 0,
+          "tag": "暗区突围"
+        },
+        {
+          "end": 20,
+          "start": 6,
+          "tag": "ARENABREAKOUT"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/HOBm2sZElK",
+          "end": 44,
+          "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+          "media_key": "3_2101598008823685120",
+          "start": 21,
+          "url": "https://t.co/HOBm2sZElK"
+        },
+        {
+          "display_url": "pic.x.com/HOBm2sZElK",
+          "end": 44,
+          "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+          "media_key": "13_2101598063169323008",
+          "start": 21,
+          "url": "https://t.co/HOBm2sZElK"
+        },
+        {
+          "display_url": "pic.x.com/HOBm2sZElK",
+          "end": 44,
+          "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+          "media_key": "3_2101598232308842496",
+          "start": 21,
+          "url": "https://t.co/HOBm2sZElK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2101598244459733030",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2101598008823685120"
+      },
+      {
+        "media_key": "13_2101598063169323008"
+      },
+      {
+        "media_key": "3_2101598232308842496"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "#暗区突围 #ARENABREAKOUT https://t.co/HOBm2sZElK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 810,
+        "media_key": "3_2101598008823685120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSpgQRiaoAAWUa1.jpg",
+        "width": 1800
+      },
+      {
+        "duration_ms": 12083,
+        "height": 576,
+        "media_key": "13_2101598063169323008",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2101598063169323008/img/O5d0c7277Sxw4UzB.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101598063169323008/vid/avc1/600x270/eS_BcwhZ4N3hz8c5.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101598063169323008/vid/avc1/800x360/zo98xWm3LWU6iF0b.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2101598063169323008/vid/avc1/1280x576/mKx8WkxWGSjjUWMo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2101598063169323008/pl/6F6csuSXqhX3MuyF.m3u8"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 810,
+        "media_key": "3_2101598232308842496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HSpgdSFbgAAmsSN.jpg",
+        "width": 1800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2101598008823685120",
+            "13_2101598063169323008",
+            "3_2101598232308842496"
+          ]
+        },
+        "author_id": "1708446662514110464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2101598244459733030",
+        "created_at": "2026-09-20T09:04:01.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-20T10:04:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2101598244459733030"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "暗区突围"
+            },
+            {
+              "end": 20,
+              "start": 6,
+              "tag": "ARENABREAKOUT"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/HOBm2sZElK",
+              "end": 44,
+              "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+              "media_key": "3_2101598008823685120",
+              "start": 21,
+              "url": "https://t.co/HOBm2sZElK"
+            },
+            {
+              "display_url": "pic.x.com/HOBm2sZElK",
+              "end": 44,
+              "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+              "media_key": "13_2101598063169323008",
+              "start": 21,
+              "url": "https://t.co/HOBm2sZElK"
+            },
+            {
+              "display_url": "pic.x.com/HOBm2sZElK",
+              "end": 44,
+              "expanded_url": "https://x.com/TixItem4527/status/2101598244459733030/video/1",
+              "media_key": "3_2101598232308842496",
+              "start": 21,
+              "url": "https://t.co/HOBm2sZElK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2101598244459733030",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2101598008823685120"
+          },
+          {
+            "media_key": "13_2101598063169323008"
+          },
+          {
+            "media_key": "3_2101598232308842496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#暗区突围 #ARENABREAKOUT https://t.co/HOBm2sZElK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息?:https://t.co/xRZn1FKrFG|？|Hrt?:26.01.12|11.03.25|？|？改？o|？cm|？kg|INFP?|CNTK?:註銷|邮箱?:430830097@qq.com|最LOVE的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 115,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 143,
+                "start": 129,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527",
+                "end": 29,
+                "expanded_url": "http://ngl.link/tixitem4527",
+                "start": 6,
+                "url": "https://t.co/xRZn1FKrFG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "？？？？",
+        "most_recent_tweet_id": "2101598244459733030",
+        "name": "?TixItem4527🏳️‍⚧🍥?",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1786026224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1784,
+          "following_count": 1515,
+          "like_count": 4408,
+          "listed_count": 3,
+          "media_count": 478,
+          "tweet_count": 2010
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

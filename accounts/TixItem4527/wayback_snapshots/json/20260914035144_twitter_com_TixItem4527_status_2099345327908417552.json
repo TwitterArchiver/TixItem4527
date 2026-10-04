@@ -1,0 +1,360 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1708446662514110464",
+    "conversation_id": "2098810388599226800",
+    "created_at": "2026-09-14T03:51:44.000Z",
+    "display_text_range": [
+      30,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-14T04:51:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2099345327908417552"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1684411421256466432",
+          "start": 0,
+          "username": "xiaomeinuya_GST"
+        },
+        {
+          "end": 29,
+          "id": "1719571122642161664",
+          "start": 17,
+          "username": "AGeSang2008"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2099345327908417552",
+    "in_reply_to_user_id": "1684411421256466432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2099173667133677781",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaomeinuya_GST @AGeSang2008 不会的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1708446662514110464",
+        "conversation_id": "2098810388599226800",
+        "created_at": "2026-09-14T03:51:44.000Z",
+        "display_text_range": [
+          30,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-14T04:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099345327908417552"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1684411421256466432",
+              "start": 0,
+              "username": "xiaomeinuya_GST"
+            },
+            {
+              "end": 29,
+              "id": "1719571122642161664",
+              "start": 17,
+              "username": "AGeSang2008"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099345327908417552",
+        "in_reply_to_user_id": "1684411421256466432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099173667133677781",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaomeinuya_GST @AGeSang2008 不会的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684411421256466432",
+        "conversation_id": "2098810388599226800",
+        "created_at": "2026-09-13T16:29:37.000Z",
+        "display_text_range": [
+          26,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-13T17:29:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2099173667133677781"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1708446662514110464",
+              "start": 0,
+              "username": "TixItem4527"
+            },
+            {
+              "end": 25,
+              "id": "1719571122642161664",
+              "start": 13,
+              "username": "AGeSang2008"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2099173667133677781",
+        "in_reply_to_user_id": "1708446662514110464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2099106555564261438",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TixItem4527 @AGeSang2008 你也不许！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息?:https://t.co/xRZn1FKrFG|？|Hrt?:26.01.12|11.03.25|？|？改？o|？cm|？kg|INFP?|CNTK?:註銷|邮箱?:430830097@qq.com|最LOVE的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 125,
+                "start": 115,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 143,
+                "start": 129,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527",
+                "end": 29,
+                "expanded_url": "http://ngl.link/tixitem4527",
+                "start": 6,
+                "url": "https://t.co/xRZn1FKrFG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "？？？？",
+        "most_recent_tweet_id": "2099345327908417552",
+        "name": "?TixItem4527🏳️‍⚧🍥?",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1786026224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1789,
+          "following_count": 1528,
+          "like_count": 4416,
+          "listed_count": 3,
+          "media_count": 475,
+          "tweet_count": 2003
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T03:52:44.000Z",
+        "description": "无证含糖🍥/跨直女(就是男跨女然后还喜欢男生)/抑郁/焦虑/阳痿/制造日期2007.12.13/172cm 39码 126斤(胖了)是一只可爱的i5-12600kf😋/INFP/hrt 2026.04/\n老婆：@TixItem4527\n家里蹲好无聊想认识更多朋友😭小男娘小药娘来互fo😭",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 105,
+                "username": "TixItem4527"
+              }
+            ]
+          }
+        },
+        "id": "1684411421256466432",
+        "is_identity_verified": false,
+        "location": "天安门左边的中南海",
+        "most_recent_tweet_id": "2099173667133677781",
+        "name": "顾诗钿.🍥🔻🔺",
+        "pinned_tweet_id": "2098043554904068205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684411421256466432/1776431216",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096130087703937024/AuV45-4L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 167,
+          "like_count": 23934,
+          "listed_count": 1,
+          "media_count": 155,
+          "tweet_count": 3033
+        },
+        "url": "",
+        "username": "xiaomeinuya_GST",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-01T04:24:53.000Z",
+        "description": "小号 @AGeCat2008｜姐姐 @Anan628769｜好妈妈 @hoel_Jul_7｜可爱小猫 @C_baba_66ccff｜可爱凛喵 @MTXRin_2nd｜臭天津的 @Bolichara_0｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "AGeCat2008"
+              },
+              {
+                "end": 29,
+                "start": 18,
+                "username": "Anan628769"
+              },
+              {
+                "end": 45,
+                "start": 34,
+                "username": "hoel_Jul_7"
+              },
+              {
+                "end": 65,
+                "start": 51,
+                "username": "C_baba_66ccff"
+              },
+              {
+                "end": 82,
+                "start": 71,
+                "username": "MTXRin_2nd"
+              },
+              {
+                "end": 100,
+                "start": 88,
+                "username": "Bolichara_0"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/AGeSang_cat",
+                "end": 23,
+                "expanded_url": "https://t.me/AGeSang_cat",
+                "start": 0,
+                "url": "https://t.co/VmDoVufD8k"
+              }
+            ]
+          }
+        },
+        "id": "1719571122642161664",
+        "is_identity_verified": false,
+        "location": "中国上海",
+        "most_recent_tweet_id": "2099142552205312092",
+        "name": "绫音AGeSang🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2061728007040208922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1719571122642161664/1732270179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004745026618953728/-KrRTPp2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2074,
+          "following_count": 1497,
+          "like_count": 198,
+          "listed_count": 5,
+          "media_count": 297,
+          "tweet_count": 7366
+        },
+        "url": "https://t.co/VmDoVufD8k",
+        "username": "AGeSang2008",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

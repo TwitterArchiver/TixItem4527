@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1708446662514110464",
+    "conversation_id": "2086823934419406901",
+    "created_at": "2026-09-11T13:41:47.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-11T14:41:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2098406652575879438"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1842497337362612224",
+          "start": 0,
+          "username": "asd6368995359"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2098406652575879438",
+    "in_reply_to_user_id": "1842497337362612224",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2093142259642531861",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@asd6368995359 I back"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1708446662514110464",
+        "conversation_id": "2086823934419406901",
+        "created_at": "2026-09-11T13:41:47.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-11T14:41:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2098406652575879438"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1842497337362612224",
+              "start": 0,
+              "username": "asd6368995359"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2098406652575879438",
+        "in_reply_to_user_id": "1842497337362612224",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2093142259642531861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@asd6368995359 I back"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1842497337362612224",
+        "conversation_id": "2086823934419406901",
+        "created_at": "2026-08-28T01:02:58.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-28T02:02:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2093142259642531861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1708446662514110464",
+              "start": 0,
+              "username": "TixItem4527"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093142259642531861",
+        "in_reply_to_user_id": "1708446662514110464",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 83,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2086823934419406901",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TixItem4527 老大，你什么时候能回来😭🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息:https://t.co/xRZn1FJTQ8|家长不管党|Hrt:26.01.12|11.03.25|无心理疾病|不改不o|172cm|53kg|INFP|CNTK:tixitem4527|邮箱:430830097@qq.com|最爱的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 137,
+                "start": 127,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 155,
+                "start": 141,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527",
+                "end": 28,
+                "expanded_url": "http://ngl.link/tixitem4527",
+                "start": 5,
+                "url": "https://t.co/xRZn1FJTQ8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "世界の樹",
+        "most_recent_tweet_id": "2098406652575879438",
+        "name": "TixItem4527🏳️‍⚧🍥",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1786026224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 1508,
+          "like_count": 4391,
+          "listed_count": 3,
+          "media_count": 473,
+          "tweet_count": 1997
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-05T09:31:09.000Z",
+        "description": "|hrt:2026.06.15|172cm.61kg|高二\n同类互fo |性格内向|09.9.26|\n不键政!|\n想找对象",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+z6DiSxDZEx04N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+z6DiSxDZEx04NWY1",
+                "start": 0,
+                "url": "https://t.co/6ImNgJpVpd"
+              }
+            ]
+          }
+        },
+        "id": "1842497337362612224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2097342465892343982",
+        "name": "雲🍥🏳️‍⚧",
+        "pinned_tweet_id": "2097268395737817568",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1842497337362612224/1788750414",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086031805225078784/DN6pGgWj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 383,
+          "following_count": 171,
+          "like_count": 2103,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 191
+        },
+        "url": "https://t.co/6ImNgJpVpd",
+        "username": "asd6368995359",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
