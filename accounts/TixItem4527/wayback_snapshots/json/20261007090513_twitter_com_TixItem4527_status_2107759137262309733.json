@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1708446662514110464",
+    "conversation_id": "2105738731718328460",
+    "created_at": "2026-10-07T09:05:13.000Z",
+    "display_text_range": [
+      14,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T10:05:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107759137262309733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1684519176541716480",
+          "start": 0,
+          "username": "YuYuMiao6626"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107759137262309733",
+    "in_reply_to_user_id": "1684519176541716480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2105738731718328460",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@YuYuMiao6626 我们班的男生倒是很多不抽烟的，毕竟一整个班40个人只有10个男生，吐槽抽烟是因为我跟其他寝室的人住一起半夜还经常有其他寝室的傻逼来串寝抽烟"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1708446662514110464",
+        "conversation_id": "2105738731718328460",
+        "created_at": "2026-10-07T09:05:13.000Z",
+        "display_text_range": [
+          14,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:05:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107759137262309733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1684519176541716480",
+              "start": 0,
+              "username": "YuYuMiao6626"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107759137262309733",
+        "in_reply_to_user_id": "1684519176541716480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105738731718328460",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@YuYuMiao6626 我们班的男生倒是很多不抽烟的，毕竟一整个班40个人只有10个男生，吐槽抽烟是因为我跟其他寝室的人住一起半夜还经常有其他寝室的傻逼来串寝抽烟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684519176541716480",
+        "conversation_id": "2105738731718328460",
+        "created_at": "2026-10-01T19:16:51.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-01T20:16:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105738731718328460"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TixItem4527/st…",
+              "end": 44,
+              "expanded_url": "https://twitter.com/TixItem4527/status/2105229754463092815",
+              "start": 21,
+              "url": "https://t.co/NLe9VNG3CL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105738731718328460",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 40,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2105229754463092815",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "唔，好的男孩子也有的啦……\n不要地图炮哦 https://t.co/NLe9VNG3CL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息:https://t.co/7pzqHavjAR||不改不o|171cm|58kg|INFP?|CNTK:註銷|邮箱:430830097@qq.com|最LOVE的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻\n等我重拾梦想",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 89,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 117,
+                "start": 103,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527|Hr…",
+                "end": 28,
+                "expanded_url": "http://ngl.link/tixitem4527|Hrt?:26.01.12|11.03.25",
+                "start": 5,
+                "url": "https://t.co/7pzqHavjAR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "互联网",
+        "most_recent_tweet_id": "2107759137262309733",
+        "name": "TixItem4527🏳️‍⚧🍥",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1790760742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1819,
+          "following_count": 1512,
+          "like_count": 4406,
+          "listed_count": 2,
+          "media_count": 482,
+          "tweet_count": 2023
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T11:00:52.000Z",
+        "description": "不知道写什么咕咕咕\n其实是某一个人的分身，但是不说哦",
+        "id": "1684519176541716480",
+        "is_identity_verified": false,
+        "location": "距离你2.1km",
+        "most_recent_tweet_id": "2107005509882827111",
+        "name": "叱咤月海鱼鱼猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684519176541716480/1790880905",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105734995113574400/B2vKDOzh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 3,
+          "like_count": 207,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 40
+        },
+        "url": "",
+        "username": "YuYuMiao6626",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

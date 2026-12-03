@@ -1,0 +1,196 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115112804885929985"
+      ]
+    },
+    "author_id": "1708446662514110464",
+    "conversation_id": "2115112813425525013",
+    "created_at": "2026-10-27T16:06:06.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T17:06:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115112813425525013"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/XYFMUKL5Ft",
+          "end": 40,
+          "expanded_url": "https://x.com/TixItem4527/status/2115112813425525013/photo/1",
+          "media_key": "3_2115112804885929985",
+          "start": 17,
+          "url": "https://t.co/XYFMUKL5Ft"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115112813425525013",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115112804885929985"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "发现一张好图(是初中同学给我的) https://t.co/XYFMUKL5Ft"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 408,
+        "media_key": "3_2115112804885929985",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpj48MbIAEEoCi.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115112804885929985"
+          ]
+        },
+        "author_id": "1708446662514110464",
+        "conversation_id": "2115112813425525013",
+        "created_at": "2026-10-27T16:06:06.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T17:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115112813425525013"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XYFMUKL5Ft",
+              "end": 40,
+              "expanded_url": "https://x.com/TixItem4527/status/2115112813425525013/photo/1",
+              "media_key": "3_2115112804885929985",
+              "start": 17,
+              "url": "https://t.co/XYFMUKL5Ft"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115112813425525013",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115112804885929985"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "发现一张好图(是初中同学给我的) https://t.co/XYFMUKL5Ft"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息:https://t.co/7pzqHavjAR||不改不o|171cm|58kg|INFP?|CNTK:註銷|邮箱:430830097@qq.com|最LOVE的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻\n等我重拾梦想",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 89,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 117,
+                "start": 103,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527|Hr…",
+                "end": 28,
+                "expanded_url": "http://ngl.link/tixitem4527|Hrt?:26.01.12|11.03.25",
+                "start": 5,
+                "url": "https://t.co/7pzqHavjAR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "互联网",
+        "most_recent_tweet_id": "2115112813425525013",
+        "name": "TixItem4527🏳️‍⚧🍥",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1790760742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1809,
+          "following_count": 1504,
+          "like_count": 4418,
+          "listed_count": 1,
+          "media_count": 484,
+          "tweet_count": 2036
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

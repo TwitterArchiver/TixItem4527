@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107758031291531264",
+        "3_2107758042452533248",
+        "3_2107758055815524352"
+      ]
+    },
+    "author_id": "1708446662514110464",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2107758065722478780",
+    "created_at": "2026-10-07T09:00:57.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T10:00:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107758065722478780"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Oyjfx3gXaG",
+          "end": 39,
+          "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+          "media_key": "3_2107758031291531264",
+          "start": 16,
+          "url": "https://t.co/Oyjfx3gXaG"
+        },
+        {
+          "display_url": "pic.x.com/Oyjfx3gXaG",
+          "end": 39,
+          "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+          "media_key": "3_2107758042452533248",
+          "start": 16,
+          "url": "https://t.co/Oyjfx3gXaG"
+        },
+        {
+          "display_url": "pic.x.com/Oyjfx3gXaG",
+          "end": 39,
+          "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+          "media_key": "3_2107758055815524352",
+          "start": 16,
+          "url": "https://t.co/Oyjfx3gXaG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107758065722478780",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2107758031291531264"
+      },
+      {
+        "media_key": "3_2107758042452533248"
+      },
+      {
+        "media_key": "3_2107758055815524352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "MC的新披风，配合夕阳挺好看的 https://t.co/Oyjfx3gXaG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2107758031291531264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBCwxebwAALZrz.jpg",
+        "width": 2400
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2107758042452533248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBCxbDbIAA695j.jpg",
+        "width": 2400
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2107758055815524352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUBCyM1aMAA1gFA.jpg",
+        "width": 2400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107758031291531264",
+            "3_2107758042452533248",
+            "3_2107758055815524352"
+          ]
+        },
+        "author_id": "1708446662514110464",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2107758065722478780",
+        "created_at": "2026-10-07T09:00:57.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T10:00:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107758065722478780"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Oyjfx3gXaG",
+              "end": 39,
+              "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+              "media_key": "3_2107758031291531264",
+              "start": 16,
+              "url": "https://t.co/Oyjfx3gXaG"
+            },
+            {
+              "display_url": "pic.x.com/Oyjfx3gXaG",
+              "end": 39,
+              "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+              "media_key": "3_2107758042452533248",
+              "start": 16,
+              "url": "https://t.co/Oyjfx3gXaG"
+            },
+            {
+              "display_url": "pic.x.com/Oyjfx3gXaG",
+              "end": 39,
+              "expanded_url": "https://x.com/TixItem4527/status/2107758065722478780/photo/1",
+              "media_key": "3_2107758055815524352",
+              "start": 16,
+              "url": "https://t.co/Oyjfx3gXaG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107758065722478780",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107758031291531264"
+          },
+          {
+            "media_key": "3_2107758042452533248"
+          },
+          {
+            "media_key": "3_2107758055815524352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "MC的新披风，配合夕阳挺好看的 https://t.co/Oyjfx3gXaG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-10-01T11:40:12.000Z",
+        "description": "匿名消息:https://t.co/7pzqHavjAR||不改不o|171cm|58kg|INFP?|CNTK:註銷|邮箱:430830097@qq.com|最LOVE的姐姐:@Liunian_a|妈妈:@laggard234472|亲姐姐:小寻\n等我重拾梦想",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 99,
+                "start": 89,
+                "username": "Liunian_a"
+              },
+              {
+                "end": 117,
+                "start": 103,
+                "username": "laggard234472"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tixitem4527|Hr…",
+                "end": 28,
+                "expanded_url": "http://ngl.link/tixitem4527|Hrt?:26.01.12|11.03.25",
+                "start": 5,
+                "url": "https://t.co/7pzqHavjAR"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/trscomunty",
+                "end": 23,
+                "expanded_url": "https://t.me/trscomunty",
+                "start": 0,
+                "url": "https://t.co/udaSHJuwFY"
+              }
+            ]
+          }
+        },
+        "id": "1708446662514110464",
+        "is_identity_verified": false,
+        "location": "互联网",
+        "most_recent_tweet_id": "2107758065722478780",
+        "name": "TixItem4527🏳️‍⚧🍥",
+        "pinned_tweet_id": "2085888533315891502",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1708446662514110464/1790760742",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026625365117120514/pH_OEIIo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1819,
+          "following_count": 1512,
+          "like_count": 4403,
+          "listed_count": 2,
+          "media_count": 482,
+          "tweet_count": 2022
+        },
+        "url": "https://t.co/udaSHJuwFY",
+        "username": "TixItem4527",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
